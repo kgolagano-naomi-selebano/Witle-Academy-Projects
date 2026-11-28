@@ -49,14 +49,14 @@ Nomsa in Finance wants the current price list. Return the SKU, product name, pro
 for every product, sorted by product line and then by price. 
 ###### Answer 1 - Every product on the price list 
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SQL%20Class%20Exer%20Answer%201.jpeg?raw=true)
+![image alt(]https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/Class%20Exer%20Answer%201.jpeg?raw=true)
 
 ###### Question 2 - One product line only 
 A customer has asked what single-origin coffees Sizwe sells. Return the SKU, product name, pack size 
 and list price for every product in the Single Origin line, most expensive first. 
 ###### Answer 2 - One product line only 
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SQL%20Class%20Exer%20Answer%202.jpeg?raw=true)
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/%20Class%20Exer%20Answer%202.jpeg?raw=true)
 
 ###### Question 3 - Wholesale customers in two provinces 
 The sales manager is planning a trip through Gauteng and the Western Cape. Return the customer ID, 
@@ -64,21 +64,22 @@ trading name, province, segment and credit limit for every Wholesale customer in
 provinces. Sort by province, then trading name. 
 ###### Answer 3 - Wholesale customers in two provinces 
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SQL%20Class%20Exer%20Answer%203.jpeg?raw=true)
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/%20Class%20Exer%20Answer%203.jpeg?raw=true)
 
 ###### Question 4 - The ten largest credit limits 
 Credit control wants to review the biggest exposures first. Return the ten customers with the highest 
 credit limit, showing their ID, trading name, province and limit. 
 ###### Answer 4 - The ten largest credit limits 
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SQL%20Class%20Exer%20Answer%204.jpeg?raw=true)
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/%20Class%20Exer%20Answer%204.jpeg?raw=true)
+
 
 ###### Question 5 - Orders in a single month 
 Return every order placed in June 2025, showing the order ID, customer ID, order date, delivery date 
 and channel, oldest first. 
 ###### Answer 5 - Orders in a single month 
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SQL%20Class%20Exer%20Answer%205.jpeg?raw=true)
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/Class%20Exer%20Answer%205.jpeg?raw=true)
 
 
 ## Part B - Aggregation
