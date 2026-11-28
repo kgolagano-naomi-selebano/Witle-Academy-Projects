@@ -49,7 +49,7 @@ Nomsa in Finance wants the current price list. Return the SKU, product name, pro
 for every product, sorted by product line and then by price. 
 ###### Answer 1 - Every product on the price list 
 
-![image alt(]https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/Class%20Exer%20Answer%201.jpeg?raw=true)
+![image alt(](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/Class%20Exer%20Answer%201.jpeg?raw=true)
 
 ###### Question 2 - One product line only 
 A customer has asked what single-origin coffees Sizwe sells. Return the SKU, product name, pack size 
@@ -184,12 +184,11 @@ Return the three highest-revenue customers in each province - twenty-four rows i
 province, trading name, revenue and the position within the province. 
 ###### Answer 18 - The top three in each province 
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/%20Class%20Exer%20Answer%2018.jpeg?raw=true0
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/%20Class%20Exer%20Answer%2018.jpeg?raw=true)
 
-###### Question 19 - Month-on-month movement 
+###### Answer 19 - Month-on-month movement 
 Return monthly revenue for the whole period, with the previous month's revenue alongside it and the 
 percentage change between them. One row per month, in date order.
-###### Answer 19 - Month-on-month movement 
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/Class%20Exer%20Answer%2019.jpeg?raw=true)
 
@@ -199,7 +198,7 @@ together. Return a type label ('Customer' or 'Vendor'), the ID, the name, and on
 for customers, vendor type for vendors). Sort by type, then name. 
 ###### Answer 20 - One list of everyone Sizwe trades with
 
-![image alt](
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/%20Class%20Exer%20Answer%2020%20A.jpeg?raw=true)
 
   Apend results
   
