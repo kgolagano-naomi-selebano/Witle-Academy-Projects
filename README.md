@@ -126,7 +126,8 @@ Product line lives on products; revenue lives on sales_lines. Return total units
 each product line, largest first. 
 ###### Answer 11 - Revenue by product line 
 
-![image alt](
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/%20Class%20Exer%20Answer%2011.jpeg?raw=true)
+
 
 ###### Question 12 - Who has never had promotional support? 
 Return every customer with a count of the trade promotions they have received - including the 
@@ -140,7 +141,8 @@ Province is on customers, the order is on sales_orders, and the money is on sale
 number of orders and the total revenue for each province, largest first.
 ###### Answer 13 - Revenue by province 
 
-![image alt](
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/%20Class%20Exer%20Answer%2013.jpeg?raw=true)
+
 
 ## Part D - Subqueries and CTEs
 
@@ -182,16 +184,14 @@ Return the three highest-revenue customers in each province - twenty-four rows i
 province, trading name, revenue and the position within the province. 
 ###### Answer 18 - The top three in each province 
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SQL%20Class%20Exer%20Answer%2018.jpeg?raw=true)
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/%20Class%20Exer%20Answer%2018.jpeg?raw=true0
 
 ###### Question 19 - Month-on-month movement 
 Return monthly revenue for the whole period, with the previous month's revenue alongside it and the 
 percentage change between them. One row per month, in date order.
 ###### Answer 19 - Month-on-month movement 
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SQL%20Class%20Exer%20Answer%2019.jpeg?raw=true)
-
-## Part F - Set operations 
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/Class%20Exer%20Answer%2019.jpeg?raw=true)
 
 ###### Question 20 - One list of everyone Sizwe trades with 
 Finance wants a single list of every party Sizwe transacts with - wholesale customers and vendors 
@@ -199,11 +199,11 @@ together. Return a type label ('Customer' or 'Vendor'), the ID, the name, and on
 for customers, vendor type for vendors). Sort by type, then name. 
 ###### Answer 20 - One list of everyone Sizwe trades with
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SQL%20Class%20Exer%20Answer%2020%20A.jpeg?raw=true)
+![image alt](
 
   Apend results
   
-![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SQL%20Class%20Exer%20Answer%2020%20B.jpeg?raw=true)
+![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/Class%20Exer%20Answer%2020%20B.jpeg?raw=true)
 
 ## 🔍 Key insights
 
