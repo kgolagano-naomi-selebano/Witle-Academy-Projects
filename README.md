@@ -212,11 +212,12 @@ for customers, vendor type for vendors). Sort by type, then name.
 
 ## 📬 References
 
-🔗[DAX function reference](https://learn.microsoft.com/dax/)
-Witle-SQL-Fundamentals-Vol1.pdf
+Resources and references used while building this project:
 
+- Kimball, Ralph. *The Data Warehouse Toolkit, 3rd Edition*. Wiley, 2013. (Star schema design and dimensional modelling.)
+- PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
 
-📘[Nova Retail Group — Sales Analytics by Clarence Mantiya](https://github.com/Clarence-Mantiya/test-project2/blob/main/README.md?plain=1) for Github layout
+The Sizwe Coffee dataset is fictional. All customer, sales, and store data was synthetically generated for this project. No real personal data is included.
 
 ---
 ## 👤 About me
