@@ -5,12 +5,13 @@ Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functio
 
 ## 20 Questions
 
-# Table of Contents
-###### Part A - Selecting and Filtering
-###### Part B - Aggregation
-###### Part C - Joins
-###### Part D - Subqueries and CTEs
-###### Part E - Window Functions
+## 📌 Table of contents
+
+- [Part A - Selecting and Filtering](#-Part-A-electing-and-Filtering)
+- [Part B - Aggregation ](#-Part-B-Aggregation)
+- [Part C - Joins](#-Part-C-Joins)
+- [Part D - Subqueries and CTEs](#-Part-D-Subqueries-and-CTEs)
+- [Part E - Window Functionss](#-Part-E-Window-Functions)
 
 ## 📦 The dataset
 The full dataset contains 9 CSV files.
