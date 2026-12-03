@@ -5,6 +5,7 @@
 - [Project overview](#-project-overview)
 - [The dataset](#-the-dataset)
 - [How the tables connect](#-how-the-tables-connect)
+- [Project parts](#-project-parts)
 - [Key insights](#-key-insights)
 - [References](#-references)
 - [About me](#-about-me)
@@ -46,10 +47,12 @@ The full dataset contains 9 CSV files.
 
 • rep_visits.customer_id and trade_promotions.customer_id → customers.customer_id
 
-## Part A Selecting and Filtering
-## Part B Aggregation
-## Part C Joins
-## Part D Subqueries and CTEs
+## 🎯 Project parts
+
+#### Part A Selecting and Filtering
+#### Part B Aggregation
+#### Part C Joins
+#### Part D Subqueries and CTEs
 
 ######  Question 1 - Every product on the price list 
 Nomsa in Finance wants the current price list. Return the SKU, product name, product line and list price 
