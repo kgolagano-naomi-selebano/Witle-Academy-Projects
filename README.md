@@ -10,7 +10,7 @@
 - [Part C Joins](#-part-c-joins)
 - [Part D Subqueries and CTEs](#-part-d-subqueries-and-ctes)
 - [Part E Window Functionss](#-part-e-window-functions)
-- [KeyiInsights](#-key-insights)
+- [Key insights](#-key-insights)
 - [References](#-references)
 - [About me](#-about-me)
   
