@@ -10,7 +10,7 @@
 - [About me](#-about-me)
   
   
-## 🗺️ Project overview
+## 📖 Project overview
 
 Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions
 
