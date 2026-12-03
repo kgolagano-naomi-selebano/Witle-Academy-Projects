@@ -1,29 +1,59 @@
-## Sql-Witle-Academy-Class-Exercise
-SQL Class Exercise. Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions
+## 🧠 Sql-Witle-Academy-Class-Exercise
 
-## The project consusts of 20 Questions
 
-# Table of Contents
-## Part A - Selecting and Filtering
-## Part B - Aggregation
-## Part C - Joins
-## Part D - Subqueries and CTEs
-## Part E - Window Functions
-## Part F - Set Operators
+## 📌 Table of contents
+
+- [Project overview](#-project-overview)
+- [Tools & skills used](#-tools--skills-used)
+- [How the tables connect](#-how-the-tables-connect)
+- [Skills demonstrated](#-skills-demonstrated)
+- [How to run](#-how-to-run)
+- [Key insights](#-key-insights)
+- [References](#-references)
+- [About me](#-about-me)
+
+🗺️ Project overview:
+
+## The project consusts of 20 Questions. Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions.  Set Operators.
+
+#### ##Part A - Selecting and Filtering
+###### Part B - Aggregation
+###### Part C - Joins
+#### Part D - Subqueries and CTEs
+#### Part E - Window Functions
+#### Part F - Set Operators
 
 ## Data sets 
 
 
+## 📦 The dataset
+The full dataset contains six CSV files. 
 
- ├── customers.csv
- ├── products.csv
- ├── sales_orders.csv
- ├── sales_lines.csv
- ├── ar_ledger.csv
- ├── reps.csv
- ├── rep_visits.csv
- ├── trade_promotions.csv
- └── vendors.csv
+| File | Rows | Description |
+| ----------------------- | ------- | ---------------------------------------------------- |
+| `customers.csv` | 1,400 | One row per customer - name, channel, segment, province, credit limit, assigned sales,representative  |
+| `products.csv` | 23 | One row per SKU - product line, pack size, list price, unit cost  |
+| `sales_orders.csv` | 45,144 |  One row per order - customer, order date, delivery date, channel, sales representative |
+| `sales_lines.csv` | 168,172 | One row per order line - SKU, units, unit price, discount, line revenue, cost of goods  |
+| `ar_ledger` | 48,144 |  One row per customer invoice - amount, due date, amount settled, settlement date |
+| `reps.csv` | 18 | Sales representatives - territory, monthly target |
+| `rep_visits.csv` | 9,400 | Visits made by sales representatives to customers, with the outcome |
+| `trade_promotions` | 640 | Promotional support given to a customer on a SKU |
+| `vendors.csv` | 74 | Suppliers - type, payment terms |
+
+## 📦 How the tables connect
+
+• sales_orders.customer_id → customers.customer_id
+
+• sales_orders.order_id → sales_lines.order_id
+
+• sales_lines.sku → products.sku
+
+• sales_orders.rep_id and customers.rep_id → reps.rep_id 
+
+• ar_ledger.customer_id → customers.customer_id
+
+• rep_visits.customer_id and trade_promotions.customer_id → customers.customer_id
  
 ## Part A - Selecting and Filtering
 
@@ -154,4 +184,28 @@ percentage change between them. One row per month, in date order.
 Finance wants a single list of every party Sizwe transacts with - wholesale customers and vendors 
 together. Return a type label ('Customer' or 'Vendor'), the ID, the name, and one detail column (province 
 for customers, vendor type for vendors). Sort by type, then name. 
+
+
+## 📖 References
+
+Resources and references used while building this project:
+
+- Kimball, Ralph. *The Data Warehouse Toolkit, 3rd Edition*. Wiley, 2013. (Star schema design and dimensional modelling.)
+- PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
+
+The Nova Retail Group dataset is fictional. All customer, sales, and store data was synthetically generated for this project. No real personal data is included.
+
+## 👤 About me
+
+I'm a data analyst building portfolio projects in SQL, Power BI and Python.
+
+- 🌐 Portfolio: https://github.com/kgolaganonaomi1-afk
+- 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
+- 📧 Email: kgolaganonaomi1gmail.com
+
+If you found this project useful, give it a ⭐ on GitHub.
+
+---
+
+*Built as part of the Witle Academy Data Analytics Programme.*
 
