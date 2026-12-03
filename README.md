@@ -1,17 +1,24 @@
 ## Witle Academy SQL Class Exercise
 
+## 📌 Table of contents
+
+- [Project Overview](#-project-overview)
+- [The dataset](#-the-dataset)
+- [How the tables connect](#-how-the-tables-connect)
+- [Part A Selecting and Filtering](#-part-a-selecting-and-filtering)
+- [Part B Aggregation ](#-part-b-aggregation)
+- [Part C Joins](#-part-c-joins)
+- [Part D Subqueries and CTEs](#-part-d-subqueries-and-ctes)
+- [Part E Window Functionss](#-part-e-window-functions)
+- [Key Insights](#-key-insights)
+- [References](#-references)
+- [About me](#-about-me)
+- 
+
 ## 🗺️ Project Overview:
 Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions
 
 The project consists of 20 Questions [WitleRef](WitleRef)
-
-## 📌 Table of contents
-
-- [Part A - Selecting and Filtering](#-Part-A-electing-and-Filtering)
-- [Part B - Aggregation ](#-Part-B-Aggregation)
-- [Part C - Joins](#-Part-C-Joins)
-- [Part D - Subqueries and CTEs](#-Part-D-Subqueries-and-CTEs)
-- [Part E - Window Functionss](#-Part-E-Window-Functions)
 
 ## 📦 The dataset
 The full dataset contains 9 CSV files.
