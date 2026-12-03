@@ -10,10 +10,10 @@
 - [Part C Joins](#-part-c-joins)
 - [Part D Subqueries and CTEs](#-part-d-subqueries-and-ctes)
 - [Part E Window Functionss](#-part-e-window-functions)
-- [Key Insights](#-key-insights)
+- [KeyiInsights](#-key-insights)
 - [References](#-references)
 - [About me](#-about-me)
-- 
+  
 
 ## 🗺️ Project Overview:
 Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions
