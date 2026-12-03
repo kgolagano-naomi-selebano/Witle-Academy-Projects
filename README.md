@@ -13,9 +13,9 @@
   
 ## 📖 Project overview
 
-Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions
+Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions;
 
-The project consists of 20 Questions [WitleRef](WitleRef)
+The project consists of 20 Questions [WitleRef](WitleRef).
 
 ## 📦 The dataset
 
@@ -53,6 +53,8 @@ The full dataset contains 9 CSV files.
 #### Part B Aggregation
 #### Part C Joins
 #### Part D Subqueries and CTEs
+
+## Part A Selecting and Filtering
 
 ######  Question 1 - Every product on the price list 
 Nomsa in Finance wants the current price list. Return the SKU, product name, product line and list price 
