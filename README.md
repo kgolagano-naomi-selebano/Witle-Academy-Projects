@@ -1,9 +1,9 @@
 ## Witle Academy SQL Class Exercise
 
-## 🗺️ SQL Class Exercise overview:
+## 🗺️ Project Overview:
 Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions
 
-## 20 Questions
+The project consists of 20 Questions [WitleRef](WitleRef)
 
 ## 📌 Table of contents
 
@@ -73,7 +73,6 @@ credit limit, showing their ID, trading name, province and limit.
 ###### Answer 4 - The ten largest credit limits 
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Sql-Witle-Academy-Class-Exercise/blob/main/SqlQuery/%20Class%20Exer%20Answer%204.jpeg?raw=true)
-
 
 ###### Question 5 - Orders in a single month 
 Return every order placed in June 2025, showing the order ID, customer ID, order date, delivery date 
@@ -208,7 +207,6 @@ for customers, vendor type for vendors). Sort by type, then name.
 ## 🔍 Key insights
 
 ----
-
 
 ## 📬 References
 
