@@ -1,7 +1,7 @@
 ## Sql-Witle-Academy-Class-Exercise
 SQL Class Exercise. Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions
 
-## 20 Questions
+## The project consusts of 20 Questions
 
 # Table of Contents
 ## Part A - Selecting and Filtering
