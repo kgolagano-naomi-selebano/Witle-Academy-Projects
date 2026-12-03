@@ -2,7 +2,7 @@
 
 ## 📌 Table of contents
 
-- [Project Overview](#-project-overview)
+- [Project overview](#-project-overview)
 - [The dataset](#-the-dataset)
 - [How the tables connect](#-how-the-tables-connect)
 - [Part A Selecting and Filtering](#-part-a-selecting-and-filtering)
