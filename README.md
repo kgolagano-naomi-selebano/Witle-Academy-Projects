@@ -15,12 +15,14 @@
 - [About me](#-about-me)
   
 
-## 🗺️ Project Overview:
+## 🗺️ Project overview
+
 Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions
 
 The project consists of 20 Questions [WitleRef](WitleRef)
 
 ## 📦 The dataset
+
 The full dataset contains 9 CSV files.
 
 | File | Rows | Description |
@@ -35,7 +37,7 @@ The full dataset contains 9 CSV files.
 | `trade_promotions` | 640 | Promotional support given to a customer on a SKU |
 | `vendors.csv` | 74 | Suppliers - type, payment terms |
 
-## How the tables connect
+## ⚙️ How the tables connect
 
 • sales_orders.customer_id → customers.customer_id
 
