@@ -5,12 +5,10 @@
 - [Project overview](#-project-overview)
 - [The dataset](#-the-dataset)
 - [How the tables connect](#-how-the-tables-connect)
-
 - [Key insights](#-key-insights)
 - [References](#-references)
 - [About me](#-about-me)
   
-
 ## 🗺️ Project overview
 
 Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions
