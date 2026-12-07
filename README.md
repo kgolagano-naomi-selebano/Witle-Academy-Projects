@@ -69,6 +69,8 @@ Select sku, product name, product line, list price
 From sizwe_products
 Order By product_line, list_price
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/Class%20Exer%20Answer%201.jpeg?raw=true)
+
 ###### Question 2 - One product line only 
 A customer has asked what single-origin coffees Sizwe sells. Return the SKU, product name, pack size 
 and list price for every product in the Single Origin line, most expensive first. 
@@ -78,6 +80,8 @@ Select SKU, product name, pack_size, list price
 From sizwe_products
 Where product_line = "Single Origin"
 Order by list_price desc
+
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%202.jpeg?raw=true)
 
 ###### Question 3 - Wholesale customers in two provinces 
 The sales manager is planning a trip through Gauteng and the Western Cape. Return the customer ID, 
@@ -89,17 +93,21 @@ Select customer_id, trading_name
 From Sizwe_customers
 Limit 50
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%203.jpeg?raw=true)
+
 ###### Question 4 - The ten largest credit limits 
 Credit control wants to review the biggest exposures first. Return the ten customers with the highest 
 credit limit, showing their ID, trading name, province and limit. 
 ###### Answer 4 - The ten largest credit limits 
-Select*
+
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%204.jpeg?raw=true)
 
 ###### Question 5 - Orders in a single month 
 Return every order placed in June 2025, showing the order ID, customer ID, order date, delivery date 
 and channel, oldest first. 
 ###### Answer 5 - Orders in a single month 
-Select*
+
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/Class%20Exer%20Answer%205.jpeg?raw=true)
 
 ## Part B - Aggregation
 
@@ -108,22 +116,28 @@ How many customers does Sizwe have in each province? Return the province and the
 first. 
 ###### Answer 6 -  Customers per province 
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%206.jpeg?raw=true)
+
 ###### Question 7 - Performance by SKU 
 For each SKU, return the total units sold, the total revenue, and the average discount percentage. Sort 
 by revenue, highest first. Round revenue to two decimals and the average discount to four. 
 ###### Answer 7 - Performance by SKU 
+
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%207.jpeg?raw=true)
 
 ###### Question 8 - Only the SKUs that matter 
 Take the previous query and keep only the SKUs with total revenue above R50 million. Also return how 
 many order lines each one appears on. 
 ###### Answer 8 - Only the SKUs that matter 
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%208.jpeg?raw=true)
 
 ###### Question 9 - Invoicing by month 
 For FY2025 only (1 July 2024 to 30 June 2025), return the number of invoices raised each month and 
 their total value. One row per month, in date order.
 ###### Answer 9 - Invoicing by month 
-https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%209.jpeg?raw=true
+
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%209.jpeg?raw=true)
 
 ## Part C - Joins
 
