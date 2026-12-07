@@ -16,12 +16,12 @@
 
 ## The project consusts of 20 Questions. Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions.  Set Operators.
 
-#### ##Part A - Selecting and Filtering
+###### Part A - Selecting and Filtering
 ###### Part B - Aggregation
 ###### Part C - Joins
-#### Part D - Subqueries and CTEs
-#### Part E - Window Functions
-#### Part F - Set Operators
+######  Part D - Subqueries and CTEs
+######  Part E - Window Functions
+###### Part F - Set Operators
 
 ## Data sets 
 
