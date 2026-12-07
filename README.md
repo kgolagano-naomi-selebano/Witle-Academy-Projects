@@ -146,20 +146,28 @@ The order table stores a customer ID, which nobody can read. Return the twenty m
 showing the order ID, order date, customer trading name, province and channel. 
 ###### Answer 10 - Orders with the customer name 
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/Class%20Exer%20Answer%2010.jpeg?raw=true)
+
 ###### Question 11 - Revenue by product line 
 Product line lives on products; revenue lives on sales_lines. Return total units and total revenue for 
 each product line, largest first. 
 ###### Answer 11 - Revenue by product line 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%2011.jpeg?raw=true)
 
 ###### Question 12 - Who has never had promotional support? 
 Return every customer with a count of the trade promotions they have received - including the 
 customers who have received none. Show the twenty with the fewest. 
 ###### Answer 12 - Who has never had promotional support? 
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%2012.jpeg?raw=true)
+
 ###### Question 13 - Revenue by province 
 Province is on customers, the order is on sales_orders, and the money is on sales_lines. Return the 
 number of orders and the total revenue for each province, largest first.
 ###### Answer 13 - Revenue by province 
+
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%2013.jpeg?raw=true)
+
 
 ## Part D - Subqueries and CTEs
 
@@ -168,15 +176,22 @@ Return every customer whose credit limit is above the average credit limit acros
 trading name, province and limit, largest first. 
 ###### Answer 14 - Customers above the average credit limit
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/Class%20Exer%20Answer%2014.jpeg?raw=true)
+
 ###### Question 15 - The ten biggest customers 
 Using a CTE to total revenue per customer first, return the top ten customers by all-time revenue with 
 their trading name, province and channel. 
 ###### Answer 15 - The ten biggest customers 
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%2015.jpeg?raw=true)
+
 ###### Question 16 - Customers no rep has ever visited 
 Return every customer who has never appeared in rep_visits. Show their ID, trading name, channel 
 and province.
 ###### Answer 16 - Customers no rep has ever visited 
+
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%2016.jpeg?raw=true)
+
 
 ## Part E - Window Functions
 
@@ -187,15 +202,22 @@ Return the top fifteen customers by all-time revenue with a rank column alongsid
 province, revenue and rank. 
 ###### Answer 17 - Ranking customers
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%2017.jpeg?raw=true)
+
 ###### Question 18 - The top three in each province 
 Return the three highest-revenue customers in each province - twenty-four rows in total. Show 
 province, trading name, revenue and the position within the province. 
 ###### Answer 18 - The top three in each province 
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%2018.jpeg?raw=true)
+
 ###### Question 19 - Month-on-month movement 
 Return monthly revenue for the whole period, with the previous month's revenue alongside it and the 
 percentage change between them. One row per month, in date order.
 ###### Answer 19 - Month-on-month movement 
+
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/Class%20Exer%20Answer%2019.jpeg?raw=true)
+
 
 ## Part F - Set operations 
 
@@ -203,6 +225,8 @@ percentage change between them. One row per month, in date order.
 Finance wants a single list of every party Sizwe transacts with - wholesale customers and vendors 
 together. Return a type label ('Customer' or 'Vendor'), the ID, the name, and one detail column (province 
 for customers, vendor type for vendors). Sort by type, then name. 
+
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/Class%20Exer%20Answer%2020%20B.jpeg?raw=true)
 
 
 
