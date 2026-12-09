@@ -21,7 +21,7 @@ trading name, province, segment and credit limit for every Wholesale customer in
 provinces. Sort by province, then trading name. 
 ###### Answer 3 - Wholesale customers in two provinces 
 
-![image](
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/02_SqlClassExercise/Sql_QueryC/SQL%20Class%20Exer%20Answer%203.jpeg?raw=true)
 
 ###### Question  - The ten largest credit limits 
 Credit control wants to review the biggest exposures first. Return the ten customers with the highest 
