@@ -1,5 +1,6 @@
 
 ## SQL Class Exercise: The project consists of 20 Questions. Selecting and Filtering. Aggregation. Joins. Subqueries and CTEs. Window Functions.  Set Operators.
+
 ######  Question 1 - Every product on the price list 
 Nomsa in Finance wants the current price list. Return the SKU, product name, product line and list price 
 for every product, sorted by product line and then by price. 
