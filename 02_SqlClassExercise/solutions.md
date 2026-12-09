@@ -6,38 +6,29 @@ Nomsa in Finance wants the current price list. Return the SKU, product name, pro
 for every product, sorted by product line and then by price. 
 ###### Answer 1 - Every product on the price list 
 
-![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/Class%20Exer%20Answer%201.jpeg?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/02_SqlClassExercise/Sql_QueryC/SQL%20Class%20Exer%20Answer%201.jpeg?raw=true)
 
 ###### Question 2 - One product line only 
 A customer has asked what single-origin coffees Sizwe sells. Return the SKU, product name, pack size 
 and list price for every product in the Single Origin line, most expensive first. 
 ###### Answer 2 - One product line only 
-%sql
-Select SKU, product name, pack_size, list price
-From sizwe_products
-Where product_line = "Single Origin"
-Order by list_price desc
 
-![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%202.jpeg?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/02_SqlClassExercise/Sql_QueryC/SQL%20Class%20Exer%20Answer%202.jpeg?raw=true)
 
 ###### Question 3 - Wholesale customers in two provinces 
 The sales manager is planning a trip through Gauteng and the Western Cape. Return the customer ID, 
 trading name, province, segment and credit limit for every Wholesale customer in either of those two 
 provinces. Sort by province, then trading name. 
 ###### Answer 3 - Wholesale customers in two provinces 
-%sql
-Select customer_id, trading_name
-From Sizwe_customers
-Limit 50
 
-![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%203.jpeg?raw=true)
+![image](
 
-###### Question 4 - The ten largest credit limits 
+###### Question  - The ten largest credit limits 
 Credit control wants to review the biggest exposures first. Return the ten customers with the highest 
 credit limit, showing their ID, trading name, province and limit. 
 ###### Answer 4 - The ten largest credit limits 
 
-![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/SqlQueryClassExercise/%20Class%20Exer%20Answer%204.jpeg?raw=true)
+![image]
 
 ###### Question 5 - Orders in a single month 
 Return every order placed in June 2025, showing the order ID, customer ID, order date, delivery date 
