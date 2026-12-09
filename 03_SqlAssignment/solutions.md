@@ -93,7 +93,7 @@ Nomsa needs the revenue split by channel for FY2024 and FY2025 side by side, wit
 FY2024 is orders placed on or before 30 June 2024. FY2025 is everything after that.
 ##### Task 1 Answer - Channel performance
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%201.png?raw=true)
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%201.png?raw=true)
 
 ###### Subscription and Wholesale channels performed almost at the same rate: Subscription grew 8.84% and Wholesale grew 8.85%. Wholesale generated the most revenue growth, + R27m (rounded off) vs + R12m (rounded off) from Subscription.
 
@@ -102,7 +102,7 @@ FY2024 is orders placed on or before 30 June 2024. FY2025 is everything after th
 For each product line, return revenue, cost of goods, gross profit and gross margin percentage. Sort by gross profit. Which line earns the most profit, and is it the same line that earns the highest margin.
 ##### Task 2 Answer - Where the profit actually comes from
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%202.png?raw=true)
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%202.png?raw=true)
 
 ###### Product Line: House Blend earns the most profit at R107.1m. Product Line: Single Origin has the highest margin at 44.27%, compared to 38.33% for Product Line: House Blend. Product Line: Bulk Commercials at is the outlier at 19.9%.
 
@@ -111,7 +111,7 @@ For each product line, return revenue, cost of goods, gross profit and gross mar
 Nomsa suspects the business is being paid more slowly than it used to be, and wants to know where the problem sits. For each channel, return the number of invoices, how many have been settled, how many are still open, the average number of days taken to settle, and the total value still outstanding. In two or three sentences: what does this tell you, and which channel would you investigate first?
 ##### Task 3 Answer - The collections problem
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%203.png?raw=true)
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%203.png?raw=true)
 
 ###### I would first investiage the Wholesale channel as this is where the collections problem sits. Wholesale channel has 3,454 invoices still open and R87,85m outstanding, compared to 44 open invoices and R7,51m outstanding for Subscription channel.
 
@@ -120,11 +120,11 @@ Nomsa suspects the business is being paid more slowly than it used to be, and wa
 Bongani wants a one-page list of the ten largest customers by FY2025 revenue, showing the trading name, segment, province, the sales representative who owns the account, and the revenue. Not every customer has a sales representative. Make sure your query does not silently drop anyone.
 ##### Task 4 Answer - The ten accounts that matter most
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%204A.png?raw=true)
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%204A.png?raw=true)
 
                                               Full list limited to 10
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%204B.png?raw=true)
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%204B.png?raw=true)
 
 ###### The "COALESCE" function was used to inspect that every customer has a sales representative and there were no "NULL" vales. Every customer therefore has a sales representative based off the output from the query.
 
@@ -133,11 +133,10 @@ Bongani wants a one-page list of the ten largest customers by FY2025 revenue, sh
 Trade promotions are how Sizwe supports its wholesale accounts. Bongani thinks some sizeable customers have been getting nothing. Return the fifteen highest-revenue Wholesale customers who have never received a trade promotion, with their segment and province. One sentence: what would you recommend doing about the top three?
 ##### Task 5 Answer - A commercial gap
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%205A.png?raw=true)
-
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%205A.png?raw=true)
                                               Full List Limited to 15
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%205B.png?raw=true)
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%205B.png?raw=true)
 
 ###### I would recommend the offer the top three [Umhlanga Fresh 108 (R3.25m), Kalahari Kitchen 42 (R2.32m) and Ridgeway Foods 308 (R2.32m)] a trade support as they are the highest revenue Wholesale customers. This would attract customer loyalty and for the customer not to go to a competitor, who does give them trade promotion support.
 
@@ -146,11 +145,10 @@ Trade promotions are how Sizwe supports its wholesale accounts. Bongani thinks s
 Each sales representative carries a monthly revenue target. Return every sales representative with their territory, their monthly target, their actual FY2025 monthly average, and that average as a percentage of target. Sort by percentage of target, best first. Every sales representative must appear, including any who generated no revenue.
 ##### Task 6 Answer - Are the sales representatives hitting target?
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%206B.png?raw=true)
-
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%206A.png?raw=true)
                                                Full List of all 18 Sales Representatives
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%206A.png?raw=true)        
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%206B.png?raw=true)
 
 ###### Sales represenatives are hitting target except for Sipho Steyn in KwaZulu-Natal and Johan Naidoo in Gauteng North.
 
@@ -159,15 +157,14 @@ Each sales representative carries a monthly revenue target. Return every sales r
 Return monthly revenue across the full two years, with the percentage change on the previous month and a rolling three-month average alongside it. In two sentences: is there a seasonal pattern, and when is Sizwe's quietest month?
 ##### Task 7 Answer - The shape of the year
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%207A.png?raw=true)
-
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%207A.png?raw=true)
                                              List for Pattern Recognition
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%207B.png?raw=true)
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%207B.png?raw=true)
 
                                               Full list with highest Revenue generation being at the end
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%207C.png?raw=true)
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%207C.png?raw=true)
 
 ###### Yes, there is a seasonal pattern. Revenue peaks mid-year June–July, declines steadily from August to a December. The cycle repeating consistently across both years. December-January are Sizwe's quietest months/seasons, posting the lowest revenue of each year (29.9M in 2023, 32.6M in 2024).
 
@@ -177,11 +174,11 @@ Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew ne
 
 ##### Task 8 - Margin moved
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%208A.png?raw=true)
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%208A.png?raw=true_
 
                                                  Full list evidencing all product lines
                                                  
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%208B.png?raw=true)
+![image alt](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/03_SqlAssignment/SqlQueryA/Task%208B.png?raw=true)
 
 ###### The margin decline was not because Sizwe Coffee did not make enough revenue got. In short, looking at each product line, not much declined. Bulk was 19.89% last year and 19.91% this year, basically the same. House Blend was 38.32% and now 38.34%, also the same. Single Origin, Capsules, Decaf, were all flat too. What actually happened is we just sold a lot more of the less expensive products. Bulk went from R110.3m to R161.5m, which is like a 46% jump, and its share went from 25% to almost 34% of total revenue. At the same time all the higher-margin stuff went down. So total revenue still grew from R441m to R480m, around 9%, but that growth was all Bulk. Bulk only makes about 20% margin while the others make 35-44%, when Bulk becomes a bigger part of the mix, the overall average declines. That's how Gross margin fell from 34.7% in FY24 to 33.0% in FY25. The product pricing is not problem, it's just the mix shifting to Bulk.
 
