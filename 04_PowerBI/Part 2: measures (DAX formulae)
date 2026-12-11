@@ -1,1 +1,83 @@
 
+# Sizwe Coffee Power BI Measures
+## Part 2: Write the Measures
+
+All measures are written as measures, not calculated columns. Each one returns the right answer at every filter level: a single month, a product line, one customer, a financial year.
+
+Copy the block below into Power BI, one measure at a time.
+
+```dax
+// 1. TRADING
+
+Revenue = SUM ( Sales[line_revenue] )
+Units Sold = SUM ( Sales[units] )
+COGS = SUM ( Sales[cogs] )
+Gross Profit = [Revenue] - [COGS]
+Gross Margin % = DIVIDE ( [Gross Profit], [Revenue] )
+Orders = DISTINCTCOUNT ( Sales[order_id] )
+Average Order Value = DIVIDE ( [Revenue], [Orders] )
+Active Customers = DISTINCTCOUNT ( Sales[customer_id] )
+
+// 2. OVER TIME
+
+Revenue PY =
+CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+Revenue YoY % =
+DIVIDE ( [Revenue] - [Revenue PY], [Revenue PY] )
+
+Revenue FYTD =
+VAR d = MAX ( 'Date'[Date] )
+VAR fy = CALCULATE ( MAX ( 'Date'[Financial Year] ), 'Date'[Date] = d )
+RETURN
+    CALCULATE (
+        [Revenue],
+        FILTER ( ALL ( 'Date' ), 'Date'[Financial Year] = fy && 'Date'[Date] <= d )
+    )
+
+Gross Margin % PY =
+CALCULATE ( [Gross Margin %], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+Gross Margin Change (pp) =
+IF (
+    NOT ISBLANK ( [Gross Margin % PY] ),
+    ( [Gross Margin %] - [Gross Margin % PY] ) * 100
+)
+
+// 3. MIX
+
+Revenue % of Total =
+DIVIDE ( [Revenue], CALCULATE ( [Revenue], ALLSELECTED () ) )
+
+// 4. RECEIVABLES
+
+Invoiced Value = SUM ( AR[invoice_amount] )
+Settled Value = SUM ( AR[amount_settled] )
+
+Open Balance =
+CALCULATE ( [Invoiced Value] - [Settled Value], AR[settlement_date] = BLANK () )
+
+Open Invoices =
+CALCULATE ( COUNTROWS ( AR ), AR[settlement_date] = BLANK () )
+
+Avg Days to Settle =
+AVERAGEX (
+    FILTER ( AR, NOT ISBLANK ( AR[settlement_date] ) ),
+    DATEDIFF ( AR[invoice_date], AR[settlement_date], DAY )
+)
+
+Weighted Days to Settle =
+VAR settled = FILTER ( AR, NOT ISBLANK ( AR[settlement_date] ) )
+RETURN
+    DIVIDE (
+        SUMX ( settled, DATEDIFF ( AR[invoice_date], AR[settlement_date], DAY ) * AR[invoice_amount] ),
+        SUMX ( settled, AR[invoice_amount] )
+    )
+
+// 5. SALES PERFORMANCE
+
+Rep Target =
+SUMX ( VALUES ( Reps[rep_id] ), Reps[target_monthly] )
+    * DISTINCTCOUNT ( 'Date'[Month Start] )
+
+Rep Attainment % = DIVIDE ( [Revenue], [Rep Target] )
