@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sizwe Coffee commercial report</title>
+<meta name="claude:search" content="Mock-up of a four-page Power BI style report for Sizwe Coffee: trading, product mix, sales reps and cash collection. Page tabs sit at the bottom like Power BI, with a financial year slicer, KPI cards, line, bar, scatter and ageing matrix visuals. Wholesale is blue and Subscription is orange throughout.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f4f6;--card:#fff;--ink:#1a1a1a;--ink2:#666;--line:#e7e7e7;--hd:#111;--w:#257de0;--s:#f47230;--bad:#dc3c3d;--good:#0a8a1f;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0f0f;--card:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#303030;--hd:#000;--bad:#eb6263;--good:#0aac23}}
+:root[data-theme="dark"]{--bg:#0f0f0f;--card:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#303030;--hd:#000;--bad:#eb6263;--good:#0aac23}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.4 "Segoe UI",system-ui,sans-serif}
+header{background:var(--hd);color:#fff;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}
+header h1{font-size:18px;margin:0;font-weight:600}header small{color:#9aa;display:block;font-weight:400;font-size:12px}
+.chips{display:flex;gap:6px;align-items:center;font-size:12px;color:#9aa}.chips button{background:#222;color:#fff;border:1px solid #444;border-radius:4px;padding:4px 10px;cursor:pointer}.chips button.on{background:var(--w);border-color:var(--w)}
+main{padding:12px;display:grid;gap:10px;grid-template-columns:repeat(12,1fr)}
+.p{display:none}.p.on{display:contents}
+.c{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px;grid-column:span 12;min-width:0}
+.c h3{font-size:12px;font-weight:600;margin:0 0 6px;color:var(--ink2)}
+.k{grid-column:span 6}.k b{font-size:26px;font-weight:600;display:block}.k span{font-size:12px;color:var(--ink2)}
+@media (min-width:760px){.k{grid-column:span 3}.h6{grid-column:span 6}.h4{grid-column:span 4}.h8{grid-column:span 8}}
+.ch{position:relative;height:230px}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:5px 6px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}th{color:var(--ink2);font-weight:600}
+.n{font-size:12px;color:var(--ink2);margin:6px 0 0}.lg{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:var(--ink2);margin-bottom:4px}.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+nav{position:sticky;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;background:none;border:0;border-top:3px solid transparent;color:var(--ink2);padding:10px 4px;font:inherit;cursor:pointer}nav button.on{border-top-color:var(--w);color:var(--ink);font-weight:600}
+.bad{color:var(--bad)}.good{color:var(--good)}
+</style></head><body>
+<header><div><h1 id="ttl">How are we trading?</h1><small>Sizwe Coffee · FY runs July to June</small></div>
+<div class="chips">Financial year <button data-fy="FY24">FY2024</button><button data-fy="FY25" class="on">FY2025</button></div></header>
+<main>
+<section class="p on" id="p0">
+<div class="c k"><span>Revenue</span><b id="k1"></b></div>
+<div class="c k"><span>Revenue YoY %</span><b id="k2"></b></div>
+<div class="c k"><span>Gross margin %</span><b id="k3"></b></div>
+<div class="c k"><span>Gross margin change (pp)</span><b id="k4"></b></div>
+<div class="c h8"><h3>Monthly revenue (R m), FY2025 vs FY2024</h3><div class="ch"><canvas id="c1" role="img" aria-label="Line chart of monthly revenue, FY2025 above FY2024"></canvas></div></div>
+<div class="c h4"><h3>Revenue year to date, FY2025 (R m)</h3><div class="ch"><canvas id="c2" role="img" aria-label="Area chart of cumulative FY2025 revenue"></canvas></div></div>
+<div class="c"><p class="n">Revenue grew 8.8% but gross margin fell 1.7 pp. Page 2 shows why.</p></div>
+</section>
+<section class="p" id="p1">
+<div class="c h6"><h3>Revenue mix by product line (%), FY2024 vs FY2025</h3><div class="lg" id="lg2"></div><div class="ch"><canvas id="c3" role="img" aria-label="Stacked bar of revenue mix by product line"></canvas></div></div>
+<div class="c h6"><h3>Mix share against gross margin %, FY2025</h3><div class="ch"><canvas id="c4" role="img" aria-label="Scatter of FY2025 revenue share against margin by product line"></canvas></div></div>
+<div class="c h6"><h3>Gross margin % by product line, FY2025</h3><div class="ch"><canvas id="c5" role="img" aria-label="Bar chart of margin by product line"></canvas></div></div>
+<div class="c h6"><h3>Revenue by channel (R m)</h3><div class="ch"><canvas id="c6" role="img" aria-label="Bar chart of revenue by channel for two financial years"></canvas></div></div>
+<div class="c"><p class="n">Bulk Commercial rose from 25.0% to 33.6% of revenue at a 19.9% margin, while the 38% to 44% lines lost share. That mix shift is the margin story.</p></div>
+</section>
+<section class="p" id="p2">
+<div class="c h6"><h3>Rep attainment % vs target, FY2025</h3><div class="ch" style="height:360px"><canvas id="c7" role="img" aria-label="Bar chart of attainment by rep"></canvas></div></div>
+<div class="c h6"><h3>Territory revenue, FY2025 (R m)</h3><div class="ch"><canvas id="c8" role="img" aria-label="Bar chart of revenue by territory"></canvas></div>
+<h3 style="margin-top:10px">Top customers, FY2025</h3>
+<table><tr><th>Customer</th><th>Channel</th><th>R m</th></tr><tr><td>Halvane Retail Group</td><td>Wholesale</td><td>38.4</td></tr><tr><td>Highveld Deli 85</td><td>Wholesale</td><td>3.4</td></tr><tr><td>Table Bay Foods 280</td><td>Wholesale</td><td>3.3</td></tr><tr><td>Umhlanga Fresh 108</td><td>Wholesale</td><td>3.2</td></tr></table></div>
+<div class="c h6"><h3>Visits against revenue by rep, FY2025</h3><div class="ch"><canvas id="c9" role="img" aria-label="Scatter of visits against revenue for each rep"></canvas></div></div>
+<div class="c h6"><p class="n">Halvane Retail Group alone is about 8% of FY2025 revenue. Visit counts don’t track revenue: the top earner made fewer visits than most reps.</p></div>
+</section>
+<section class="p" id="p3">
+<div class="c k"><span>Open balance at 30 Jun 2025</span><b>R88.6m</b></div>
+<div class="c k"><span>Open invoices</span><b>3,498</b></div>
+<div class="c k"><span>Weighted days to settle</span><b>62.8</b></div>
+<div class="c k"><span>Avg days to settle</span><b>~57</b></div>
+<div class="c h6"><h3>Ageing at 30 Jun 2025 (R m)</h3>
+<table><tr><th>Days past due</th><th style="color:var(--w)">Wholesale</th><th style="color:var(--s)">Subscription</th></tr>
+<tr><td>Current</td><td style="background:rgba(37,125,224,.35)">61.9</td><td>0.8</td></tr><tr><td>1–30</td><td style="background:rgba(37,125,224,.14)">21.2</td><td>0.0</td></tr><tr><td>31–60</td><td style="background:rgba(37,125,224,.07)">4.5</td><td>0.0</td></tr><tr><td>61–90</td><td>0.2</td><td>0.0</td></tr><tr><td>90+</td><td>0.0</td><td>0.0</td></tr></table></div>
+<div class="c h6"><h3>Weighted days to settle by invoice quarter</h3><div class="ch" style="height:200px"><canvas id="c10" role="img" aria-label="Line chart of weighted days to settle by quarter rising from 37 to 63"></canvas></div><p class="n">Stops at Jan 2025. Later invoices aren’t fully paid yet, so the figure looks falsely fast.</p></div>
+<div class="c"><h3>Collections list: accounts to phone</h3><table><tr><th>Account</th><th>Channel</th><th>Terms</th><th>Overdue (R m)</th><th>Oldest (days)</th></tr><tr><td>Halvane Retail Group</td><td>Wholesale</td><td>60</td><td>3.54</td><td>51</td></tr><tr><td>Table Bay Foods 280</td><td>Wholesale</td><td>60</td><td>0.44</td><td>39</td></tr><tr><td>Highveld Deli 85</td><td>Wholesale</td><td>60</td><td>0.29</td><td>50</td></tr><tr><td>Umhlanga Fresh 108</td><td>Wholesale</td><td>60</td><td>0.28</td><td>20</td></tr><tr><td>Highveld Deli 28</td><td>Wholesale</td><td>60</td><td>0.24</td><td>40</td></tr></table></div>
+</section>
+</main>
+<nav id="nav"></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+var W='#257de0',S='#f47230',G='#9a9a9a',PL=['#6a4ce2','#00b894','#f2a600','#ee7fac','#008a17'];
+var cs=getComputedStyle(document.documentElement),tc=cs.getPropertyValue('--ink2').trim()||'#666',gc=cs.getPropertyValue('--line').trim()||'#e7e7e7';
+Chart.defaults.color=tc;Chart.defaults.font.size=11;Chart.defaults.maintainAspectRatio=false;Chart.defaults.plugins.legend.display=false;
+var M=['Jul','Aug','Sep','Oct','Nov','Dec','Jan','Feb','Mar','Apr','May','Jun'];
+var a=[41.1,39.6,36.8,35.8,34.4,29.9,31.3,35.2,37.3,38.0,40.4,41.5],b=[44.6,43.1,40.0,39.0,37.4,32.6,34.2,38.2,40.5,41.3,43.9,45.1];
+var cum=[],t=0;b.forEach(function(v){t+=v;cum.push(+t.toFixed(1))});
+var ax={grid:{color:gc},border:{display:false}},nx={grid:{display:false}};
+function mk(id,cfg){new Chart(document.getElementById(id),cfg)}
+function lg(el,items){document.getElementById(el).innerHTML=items.map(function(i){return '<span><i style="background:'+i[1]+'"></i>'+i[0]+'</span>'}).join('')}
+mk('c1',{type:'line',data:{labels:M,datasets:[{label:'FY2025',data:b,borderColor:W,backgroundColor:W,borderWidth:2,pointRadius:0,tension:.3},{label:'FY2024',data:a,borderColor:G,borderDash:[4,3],borderWidth:2,pointRadius:0,tension:.3}]},options:{scales:{y:ax,x:nx},plugins:{legend:{display:true,labels:{boxWidth:10}}}}});
+mk('c2',{type:'line',data:{labels:M,datasets:[{data:cum,borderColor:W,backgroundColor:'rgba(37,125,224,.12)',fill:true,borderWidth:2,pointRadius:0,tension:.2}]},options:{scales:{y:ax,x:nx}}});
+var P=['Bulk Commercial','House Blend','Single Origin','Capsules','Decaf'],s24=[25.0,32.1,19.5,12.9,10.5],s25=[33.6,28.7,17.6,10.8,9.2],gm=[19.9,38.3,44.3,38.9,35.8];
+lg('lg2',P.map(function(p,i){return [p,PL[i]]}));
+mk('c3',{type:'bar',data:{labels:['FY2024','FY2025'],datasets:P.map(function(p,i){return{label:p,data:[s24[i],s25[i]],backgroundColor:PL[i],borderRadius:3,maxBarThickness:70}})},options:{scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,max:100,grid:{color:gc}}},plugins:{tooltip:{callbacks:{label:function(c){return c.dataset.label+': '+c.parsed.y+'%'}}}}}});
+mk('c4',{type:'scatter',data:{datasets:P.map(function(p,i){return{label:p,data:[{x:s25[i],y:gm[i]}],backgroundColor:PL[i],pointRadius:9}})},options:{scales:{x:{title:{display:true,text:'Share of revenue %'},grid:{color:gc},min:5,max:40},y:{title:{display:true,text:'Gross margin %'},grid:{color:gc},min:10,max:50}},plugins:{legend:{display:true,labels:{boxWidth:10}}}}});
+mk('c5',{type:'bar',data:{labels:P,datasets:[{data:gm,backgroundColor:PL,borderRadius:3,maxBarThickness:36}]},options:{indexAxis:'y',scales:{x:ax,y:nx}}});
+mk('c6',{type:'bar',data:{labels:['FY2024','FY2025'],datasets:[{label:'Wholesale',data:[308.2,335.4],backgroundColor:W,borderRadius:3},{label:'Subscription',data:[132.8,144.6],backgroundColor:S,borderRadius:3}]},options:{scales:{y:ax,x:nx},plugins:{legend:{display:true,labels:{boxWidth:10}}}}});
+var R=[['Karabo van Wyk',250],['Kagiso Mkhize',250],['Johan Maluleke',243],['Anele Naidoo',224],['Anele Zwane',205],['Karabo Mokoena',197],['Anele Ismail',192],['Chantal Ismail',190],['Pieter Pillay',172],['Nomsa Botha',159],['Kagiso Dlamini',135],['Chantal Adams',129],['Karabo Zwane',126],['Sibusiso Nkosi',119],['Bongani Mahlangu',116],['Anele Botha',108],['Sipho Steyn',98],['Johan Naidoo',78]];
+mk('c7',{type:'bar',data:{labels:R.map(function(r){return r[0]}),datasets:[{data:R.map(function(r){return r[1]}),backgroundColor:R.map(function(r){return r[1]<100?'#dc3c3d':W}),borderRadius:2,maxBarThickness:14}]},options:{indexAxis:'y',scales:{x:ax,y:{grid:{display:false},ticks:{font:{size:10}}}},plugins:{tooltip:{callbacks:{label:function(c){return c.parsed.x+'% of target'}}}}}});
+mk('c8',{type:'bar',data:{labels:['Gauteng North','Gauteng South','Western Cape','KwaZulu-Natal','Eastern Cape','Central','Northern'],datasets:[{data:[95.3,84.0,78.5,73.0,55.4,52.2,41.6],backgroundColor:W,borderRadius:3,maxBarThickness:18}]},options:{indexAxis:'y',scales:{x:ax,y:nx}}});
+var V=[[219,60.0],[248,28.5],[278,30.1],[304,23.3],[343,27.9],[332,24.8],[249,22.2],[160,14.0],[277,28.4],[219,24.1],[187,23.5],[325,27.6],[249,27.4],[227,19.4],[236,21.3],[272,27.0],[237,24.2],[338,26.2]];
+mk('c9',{type:'scatter',data:{datasets:[{data:V.map(function(v){return{x:v[0],y:v[1]}}),backgroundColor:W,pointRadius:5}]},options:{scales:{x:{title:{display:true,text:'Visits'},grid:{color:gc},min:100},y:{title:{display:true,text:'Revenue R m'},grid:{color:gc}}}}});
+mk('c10',{type:'line',data:{labels:['Q3 23','Q4 23','Q1 24','Q2 24','Q3 24','Q4 24'],datasets:[{data:[36.9,36.8,41.0,48.5,56.1,62.8],borderColor:W,backgroundColor:W,borderWidth:2,pointRadius:4,tension:.2}]},options:{scales:{y:{grid:{color:gc},min:30},x:nx}}});
+var T=['How are we trading?','What are we selling?','Who is selling it?','Where is our cash?'],N=['1 Trading','2 Mix','3 Reps','4 Cash'],nav=document.getElementById('nav');
+function go(i){for(var j=0;j<4;j++){document.getElementById('p'+j).className='p'+(j==i?' on':'');nav.children[j].className=j==i?'on':''}document.getElementById('ttl').textContent=T[i];window.dispatchEvent(new Event('resize'))}
+N.forEach(function(n,i){var x=document.createElement('button');x.textContent=n;x.onclick=function(){go(i)};nav.appendChild(x)});nav.children[0].className='on';
+var F={FY24:['R441.0m','—','34.7%','—'],FY25:['R480.0m','+8.8%','33.0%','-1.7 pp']};
+function fy(k){var v=F[k];['k1','k2','k3','k4'].forEach(function(id,i){var e=document.getElementById(id);e.textContent=v[i];e.className=(i==3&&k=='FY25')?'bad':''});[].forEach.call(document.querySelectorAll('[data-fy]'),function(b){b.className=b.dataset.fy==k?'on':''})}
+[].forEach.call(document.querySelectorAll('[data-fy]'),function(b){b.onclick=function(){fy(b.dataset.fy)}});fy('FY25');
+</script></body></html>
