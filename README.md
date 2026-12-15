@@ -113,12 +113,6 @@ The database uses a classic **star schema** with one fact table and four dimensi
 
 ## 🔍 Key insights
 
-1. Revenue grew but gross margin fell from 34.7% to 33.0%. The fall is product mix, not discounting.
-2. Low margin Bulk Commercial grew and took share.Phase 3 shows cash is stuck in Wholesale debtors. Debtors rose, overdue rose, and collection days rose.
-3. Wholesale also carries R12.9m in listing fees and promotions that gross margin does not show.Result: Subscription keeps 32.8c per R1, Wholesale keeps 26.6c per R1.
-4. Wholesale carries R12.9m in listing fees and promotions that gross margin never shows. Subscription carries R0 in listing fees and promotions.
-5.  Sizwe Coffee sold more of the low margin product and less of the high margin products.
-
 ➡️ [02_SqlClassExercise](02_SqlClassExercise/solutions.md)
 
 ➡️ [03_SqlAssignment](03_SqlAssignment/solutions.md)
