@@ -214,9 +214,9 @@ Final-Capstone/
     ├── sizwe_sales_orders.csv
     ├── sizwe_trade_promotions.csv
     └── sizwe_vendors.csv
-
-`````                  
 ```
+
+---
 
 ## 📬 References
 
@@ -227,6 +227,7 @@ Resources and references used while building this project:
 - Microsoft Learn: [Power BI guidance and best practices](https://learn.microsoft.com/power-bi/guidance/)
 - PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
 
+---
 
 ## 👤 About me
 
@@ -243,5 +244,4 @@ If you found this project useful, give it a ⭐ on GitHub.
 *Built as part of the Witle Academy Data Analytics Programme.*
 
 ---
-
 
