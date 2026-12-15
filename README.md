@@ -235,11 +235,6 @@ Final-Capstone/
 `````                  
 ```
 
----
-
-
----
-
 ## 📬 References
 
 Resources and references used while building this project:
