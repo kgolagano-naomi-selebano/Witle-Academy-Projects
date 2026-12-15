@@ -117,7 +117,8 @@ The database uses a classic **star schema** with one fact table and four dimensi
 2. The margin drop is a mix problem, not a cost problem.
 3. The collections problem is Wholesale, and it was Sizwe Coffee's problem. Terms changed from 30 days to 60 days in January 2024. Customers went from 51 days against 30, about 21 days overdue, to 85 days against 60, about 25 days overdue.
 4. Big Wholesale accounts are getting not getiing promoitonal support, while reps are mostly hitting target.
-5. 
+5. Umhlanga Fresh 108 is No. 1 in Gauteng at R6.22m, and it is also one of the big accounts getting zero promotion support.
+   
 ➡️ [02_SqlClassExercise](02_SqlClassExercise/solutions.md)
 
 ➡️ [03_SqlAssignment](03_SqlAssignment/solutions.md)
