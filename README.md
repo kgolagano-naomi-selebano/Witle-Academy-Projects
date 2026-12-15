@@ -131,7 +131,7 @@ The database uses a classic **star schema** with one fact table and four dimensi
 
 Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Manager) on the overall revenue analysis.
 
-![images](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Trading.png?raw=true)
+![images](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Images/Trading.png?raw=true)
 
 **Designed to answer:**
 - Is revenue growing year-on-year?
@@ -141,7 +141,7 @@ Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Mana
 
 Built for understanding what we are selling and to whom.
 
-![images](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Selling.png?raw=true)
+![images](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Images/Selling.png?raw=true)
 
 **Designed to answer:**
 - How has the mix moved over the past 2 years?
@@ -152,7 +152,7 @@ Built for understanding what we are selling and to whom.
 
 Built for understanding who is selling.
 
-![images](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Reps.png?raw=true)
+![images](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Images/Reps.png?raw=true)
 
 **Designed to answer:**
 - Are reps hitting target?
@@ -167,7 +167,7 @@ Built for understand where our money is sitting.
 - Where is our cash sittting?
 - Are debtors taking long to pay
 
-![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Cash.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Images/Cash.png?raw=true)
 
 ---
 ## 📁 Project structure
