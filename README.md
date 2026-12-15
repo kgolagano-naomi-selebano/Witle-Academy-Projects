@@ -1,10 +1,17 @@
 # Witle Academy Data-Fundamentals: Projects
 
 
-## 🎯 Project Overview
+## 🎯 Projects Overview
 
-Various 
+The projects contains various subsets were variours skilss were taught. The projects were:
 
+➡️ [01_DataFundamentals](01_DataFundamentals/)
+
+➡️ [02_SqlClassExercise](02_SqlClassExercise/)
+
+➡️ [03_SqlAssignment](03_SqlAssignment/)
+
+➡️ [04_PowerBI](04_PowerBI/)
 
 ## 📌 Table of contents
 
@@ -22,19 +29,15 @@ Various
 
 ## 📌 The problem
 
-- Hypothesis 1: Find out what is actually happening to this business. Not what the management pack says - what the data says. 
-- Hypothesis 2: Where to put the next five million rand. Proposal to the board: what Sizwe Coffee should do more of, what it is worth, and what could go wrong with it.
+The 4 projects were had variours problems needed to be solved and are as folllows:
 
+➡️ [01_DataFundamentals](01_DataFundamentals/business-questions.md)
 
-The 4 projects were:
+➡️ [02_SqlClassExercise](02_SqlClassExercise/business-questions.md))
 
-➡️ 01_DataFundamentals [01_DataFundamentals](01_DataFundamentals/business-questions.md)
+➡️ [03_SqlAssignment](03_SqlAssignment/business-questions.md))
 
-➡️ 02_SqlClassExercise  [02_SqlClassExercise](02_SqlClassExercise/)
-
-➡️ 03_SqlAssignment  [03_SqlAssignment](03_SqlAssignment/)
-
-➡️ 04_PowerBI  [04_PowerBI](04_PowerBI/)
+➡️ [04_PowerBI](04_PowerBI/business-questions.md))
 
 
 ## 💻 Tools & skills used
@@ -115,6 +118,12 @@ The database uses a classic **star schema** with one fact table and four dimensi
 3. Wholesale also carries R12.9m in listing fees and promotions that gross margin does not show.Result: Subscription keeps 32.8c per R1, Wholesale keeps 26.6c per R1.
 4. Wholesale carries R12.9m in listing fees and promotions that gross margin never shows. Subscription carries R0 in listing fees and promotions.
 5.  Sizwe Coffee sold more of the low margin product and less of the high margin products.
+
+➡️ [02_SqlClassExercise](02_SqlClassExercise/solutions.md))
+
+➡️ [03_SqlAssignment](03_SqlAssignment/solutions.md))
+
+➡️ [04_PowerBI](04_PowerBI/solutions.md))
 
 ## 📊 Dashboards
 
