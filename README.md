@@ -172,9 +172,16 @@ Built for understand where our money is sitting.
   
 '''
 ---
+│```
 
+```
 
+---
 ## 📁 Project structure
+
+```
+
+---
 
 
 Final-Capstone/
