@@ -168,9 +168,6 @@ Built for understand where our money is sitting.
 **Designed to answer:**
 - Where is our cash sittting?
 - Are debtors taking long to pay
-│```
-
-```
 
 ---
 ## 📁 Project structure
