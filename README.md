@@ -127,28 +127,37 @@ The database uses a classic **star schema** with one fact table and four dimensi
 
 ## 📊 Dashboards
 
-### Revenue Analysis: Situation overview
+### How are we trading?
 
-Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Manager) and The board on the overall revenue analysis.
+Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Manager) on the overall revenue analysis.
 
-![images](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Overall.png?raw=true)
+![images](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Trading.png?raw=true)
 
 **Designed to answer:**
 - Is revenue growing year-on-year?
 - Why margin fell?
 
-### Margin
+### How are we selling?
 
-Built for understanding where the margin fell.
+Built for understanding what we are selling and to whom.
 
-![images](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Margin%20fall.png?raw=true)
-
+![images](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Selling.png?raw=true)
 
 **Designed to answer:**
-- Was discounting the reason behind the margin fall?
-- Performance of the various product line?
-- Did product mix the reason for the margin fall?
+- How has the mix moved over the past 2 years?
+- Relationship betwenen mix and margin?
+- Product line vs Channel?
 
+### Reps?
+
+Built for understanding who is selling.
+
+![images](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Reps.png?raw=true)
+
+**Designed to answer:**
+- Are reps hitting target?
+- Terittory performance, the cusomers that matter?
+- Visit activity lines up with revenue?
 
 ## Cash
 
@@ -158,21 +167,7 @@ Built for understand where our money is sitting.
 - Where is our cash sittting?
 - Are debtors taking long to pay
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Cash.png?raw=true)
-
-## Proposal venture
-
-Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Manager) and The board on the where to invest the next R5m.
-
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Proposal.png?raw=true)
-
-**Designed to answer:**
-- Where should the next 5m go?
-  
-
-│```
-
-```
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Cash.png?raw=true)
 
 ---
 ## 📁 Project structure
@@ -240,50 +235,5 @@ If you found this project useful, give it a ⭐ on GitHub.
 
 ---
 
-  
 
-
-
-
-## 🗺️ Data-Fundamentals - ERD-Diagram overview:
-ERD Diagram of Witle Online Retail System - Understanding the relationships and database-design, entity-relationship-diagram, relational-diagram and data-modelling.## 🧠 Sql-Witle-Academy-Class-Exercise
-
-![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/01_DataFundamentals/solution_ERD%20Diagram.png?raw=true)
-
-# Witle Academy Data-Fundamentals: SQL - Class Exercise
-
-## 📌 Table of contents
-
-- [Project overview](#-project-overview)
-- [Tools & skills used](#-tools--skills-used)
-- [How the tables connect](#-how-the-tables-connect)
-- [Skills demonstrated](#-skills-demonstrated)
-- [How to run](#-how-to-run)
-- [Key insights](#-key-insights)
-
-🗺️ Project overview 
-
-
-## 📖 References
-
-Resources and references used while building this project:
-
-- Kimball, Ralph. *The Data Warehouse Toolkit, 3rd Edition*. Wiley, 2013. (Star schema design and dimensional modelling.)
-- PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
-
-The Nova Retail Group dataset is fictional. All customer, sales, and store data was synthetically generated for this project. No real personal data is included.
-
-## 👤 About me
-
-I'm a data analyst building portfolio projects in SQL, Power BI and Python.
-
-- 🌐 Portfolio: https://github.com/kgolaganonaomi1-afk
-- 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
-- 📧 Email: kgolaganonaomi1gmail.com
-
-If you found this project useful, give it a ⭐ on GitHub.
-
----
-
-*Built as part of the Witle Academy Data Analytics Programme.*
 
