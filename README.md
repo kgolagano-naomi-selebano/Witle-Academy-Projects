@@ -166,6 +166,81 @@ Built for understand where our money is sitting.
 **Designed to answer:**
 - Where is our cash sittting?
 - Are debtors taking long to pay
+│```
 
+```
+
+---
+## 📁 Project structure
+
+
+Final-Capstone/
+├── README.md                          ← You are here
+│├── 01_DataFundamentals/               ← Data modelling
+│   ├── business-questions.md          ← The questions this project answers
+│   └── solution_ERD Diagram.png       ← Entity relationship diagram
+│
+├── 02_SqlClassExercise/               ← SQL class exercise
+│   ├── Sql_QueryC/                    ← Query files
+│   ├── business-questions.md          ← The questions this project answers
+│   ├── solutions.md                   ← Solutions to the questions
+│   └── sql_class_exercise_queries.html
+│
+├── 03_SqlAssignment/                  ← SQL assignment
+│   ├── SqlQueryA/                     ← Query files
+│   ├── Sql_queries_assignment 2.html
+│   ├── business-questions.md          ← The questions this project answers
+│   └── solutions.md                   ← Solutions to the questions
+│
+├── 04_PowerBI/                        ← Sizwe Commercial Power BI project
+│   ├── Images/                        ← Dashboard screenshots
+│   ├── Part_02_Measures (DAX formulas)
+│   ├── Part_03_Model_Note_Sizwe_Commercial
+│   ├── Part_4_02_Memo_Nomsa_Dlamini
+│   ├── Sizwe_Commercials.pbix         ← Power BI report
+│   ├── business-questions.md          ← The questions this project answers
+│   └── solutions.md                   ← Solutions to the questions
+│
+└── Dataset/                           ← Sizwe Coffee source tables (CSV)
+    ├── sizwe_ar_ledger.csv
+    ├── sizwe_customers.csv
+    ├── sizwe_products.csv
+    ├── sizwe_rep_visits.csv
+    ├── sizwe_reps.csv
+    ├── sizwe_sales_lines.csv
+    ├── sizwe_sales_orders.csv
+    ├── sizwe_trade_promotions.csv
+    └── sizwe_vendors.csv
+
+```
+
+---
+
+## 📬 References
+
+Resources and references used while building this project:
+
+- Kimball, Ralph. *The Data Warehouse Toolkit, 3rd Edition*. Wiley, 2013. (Star schema design and dimensional modelling.)
+- Microsoft Learn: [DAX function reference](https://learn.microsoft.com/dax/)
+- Microsoft Learn: [Power BI guidance and best practices](https://learn.microsoft.com/power-bi/guidance/)
+- PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
+
+---
+
+## 👤 About me
+
+I'm a data analyst building portfolio projects in SQL, Power BI and Python.
+
+- 🌐 Portfolio: https://github.com/kgolaganonaomi1-afk
+- 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
+- 📧 Email: kgolaganonaomi1gmail.com
+
+If you found this project useful, give it a ⭐ on GitHub.
+
+---
+
+*Built as part of the Witle Academy Data Analytics Programme.*
+
+---
 ![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Images/Cash.png?raw=true)
 
