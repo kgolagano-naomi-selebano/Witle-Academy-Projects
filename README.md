@@ -119,11 +119,11 @@ The database uses a classic **star schema** with one fact table and four dimensi
 4. Wholesale carries R12.9m in listing fees and promotions that gross margin never shows. Subscription carries R0 in listing fees and promotions.
 5.  Sizwe Coffee sold more of the low margin product and less of the high margin products.
 
-➡️ [02_SqlClassExercise](02_SqlClassExercise/solutions.md))
+➡️ [02_SqlClassExercise](02_SqlClassExercise/solutions.md)
 
-➡️ [03_SqlAssignment](03_SqlAssignment/solutions.md))
+➡️ [03_SqlAssignment](03_SqlAssignment/solutions.md)
 
-➡️ [04_PowerBI](04_PowerBI/solutions.md))
+➡️ [04_PowerBI](04_PowerBI/solutions.md)
 
 ## 📊 Dashboards
 
