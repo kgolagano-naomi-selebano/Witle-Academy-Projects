@@ -103,7 +103,7 @@ If you just want to look at the data, the CSV files in `data/` open directly in 
 
 The database uses a classic **star schema** with one fact table and four dimensions.
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/present.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/01_DataFundamentals/solution_ERD%20Diagram.png?raw=true)
 
 **Why star schema?**
 
