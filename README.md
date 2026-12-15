@@ -169,6 +169,8 @@ Built for understand where our money is sitting.
 
 ![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Images/Cash.png?raw=true)
 
+
+
 ---
 ## 📁 Project structure
 
@@ -205,6 +207,9 @@ Final-Capstone/
 ├── Proposal.png                       ← Dashboard: venture case
 └── present.png                        ← Presentation screenshot
 ```
+
+---
+
 
 ---
 
