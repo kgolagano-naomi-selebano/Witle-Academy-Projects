@@ -163,6 +163,8 @@ Built for understanding who is selling.
 
 Built for understand where our money is sitting.
 
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Images/Cash.png?raw=true)
+
 **Designed to answer:**
 - Where is our cash sittting?
 - Are debtors taking long to pay
@@ -242,5 +244,5 @@ If you found this project useful, give it a ⭐ on GitHub.
 *Built as part of the Witle Academy Data Analytics Programme.*
 
 ---
-![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/04_PowerBI/Images/Cash.png?raw=true)
+
 
