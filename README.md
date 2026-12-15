@@ -3,7 +3,7 @@
 ## 🗺️ Data-Fundamentals - ERD-Diagram overview:
 ERD Diagram of Witle Online Retail System - Understanding the relationships and database-design, entity-relationship-diagram, relational-diagram and data-modelling.## 🧠 Sql-Witle-Academy-Class-Exercise
 
-![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/ERD%20Assignment/ERD%20Diagram.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Witle-Academy-Projects/blob/main/01_DataFundamentals/solution_ERD%20Diagram.png?raw=true)
 
 # Witle Academy Data-Fundamentals: SQL - Class Exercise
 
