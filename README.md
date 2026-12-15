@@ -59,7 +59,7 @@ The 4 projects were had variours problems needed to be solved and are as folllow
   
 ## 📦 The dataset
 
-The full dataset lives in [Dataset/](dataset) as five CSV files. It's **fully synthetic** no real customer or revenuee data is included, but it's been generated to look and behave like a real retail dataset, with the natural skew you'd expect (example, Gauteng over-indexed, December peaks, year-on-year growth.).
+The full dataset lives in [Dataset](Dataset/) as five CSV files. It's **fully synthetic** no real customer or revenuee data is included, but it's been generated to look and behave like a real retail dataset, with the natural skew you'd expect (example, Gauteng over-indexed, December peaks, year-on-year growth.).
 
 | File | Rows | Description |
 | ----------------------- | ------- | ---------------------------------------------------- |
