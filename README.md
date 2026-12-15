@@ -169,23 +169,6 @@ Built for understand where our money is sitting.
 - Where is our cash sittting?
 - Are debtors taking long to pay
 
-  
-'''
----
-│```
-
-```
-
----
-## 📁 Project structure
-
-```
-
----
-
-
-Final-Capstone/
-
 
 ```
 
@@ -244,7 +227,6 @@ Resources and references used while building this project:
 - Microsoft Learn: [Power BI guidance and best practices](https://learn.microsoft.com/power-bi/guidance/)
 - PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
 
----
 
 ## 👤 About me
 
