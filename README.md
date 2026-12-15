@@ -33,11 +33,11 @@ The 4 projects were had variours problems needed to be solved and are as folllow
 
 ➡️ [01_DataFundamentals](01_DataFundamentals/business-questions.md)
 
-➡️ [02_SqlClassExercise](02_SqlClassExercise/business-questions.md))
+➡️ [02_SqlClassExercise](02_SqlClassExercise/business-questions.md)
 
-➡️ [03_SqlAssignment](03_SqlAssignment/business-questions.md))
+➡️ [03_SqlAssignment](03_SqlAssignment/business-questions.md)
 
-➡️ [04_PowerBI](04_PowerBI/business-questions.md))
+➡️ [04_PowerBI](04_PowerBI/business-questions.md)
 
 
 ## 💻 Tools & skills used
