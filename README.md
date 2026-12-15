@@ -96,7 +96,7 @@ This dataset is not messy in the same ways real retail data is messy. Data profi
 
 ### Quick exploration (CSVs only)
 
-If you just want to look at the data, the CSV files in `data/` open directly in Excel, Power BI, Python, or any SQL tool that supports CSV import. No database setup required.
+If you just want to look at the data, the CSV files in `[Dataset](Dataset/) open directly in Excel, Power BI, Python, or any SQL tool that supports CSV import. No database setup required.
 
 
 ## 🗂️ Data model
@@ -169,7 +169,11 @@ Built for understand where our money is sitting.
 - Where is our cash sittting?
 - Are debtors taking long to pay
 
+  
+'''
 ---
+
+
 ## 📁 Project structure
 
 
