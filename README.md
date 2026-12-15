@@ -26,21 +26,15 @@ Various
 - Hypothesis 2: Where to put the next five million rand. Proposal to the board: what Sizwe Coffee should do more of, what it is worth, and what could go wrong with it.
 
 
-Nomsa Dlamini has given you the full dataset and two instructions. The five phases of the project were identified:
+The 4 projects were:
 
-➡️ Phase 1 - Understand the business
+➡️ 01_DataFundamentals [01_DataFundamentals](01_DataFundamentals/business-questions.md)
 
-➡️ Phase 2 - Diagnose the margin
+➡️ 02_SqlClassExercise  [02_SqlClassExercise](02_SqlClassExercise/)
 
-➡️ Phase 3 - Follow the cash
+➡️ 03_SqlAssignment  [03_SqlAssignment](03_SqlAssignment/)
 
-➡️ Phase 4 - Build the venture case
-
-➡️ Phase 5 - Present it
-
-[docs](docs/business-questions.md)
-
-[docs](docs/solutions.md)
+➡️ 04_PowerBI  [04_PowerBI](04_PowerBI/)
 
 
 ## 💻 Tools & skills used
@@ -62,18 +56,33 @@ Nomsa Dlamini has given you the full dataset and two instructions. The five phas
   
 ## 📦 The dataset
 
-The full dataset lives in [data/](data) as five CSV files. It's **fully synthetic** no real customer or revenuee data is included, but it's been generated to look and behave like a real retail dataset, with the natural skew you'd expect (example, Gauteng over-indexed, December peaks, year-on-year growth.).
+The full dataset lives in [Dataset/](dataset) as five CSV files. It's **fully synthetic** no real customer or revenuee data is included, but it's been generated to look and behave like a real retail dataset, with the natural skew you'd expect (example, Gauteng over-indexed, December peaks, year-on-year growth.).
 
-| No | File        | Rows      | Description |
-| ----|------------------- | ----------- | ---------------------------------------------------- |
-| 1 | `sales_orders.csv` | 48 144 | One row per order - customer, order date, delivery date, channel, sales representative. |
-| 2 | `sales_lines.csv` | 168 172 |  One row per order line - SKU, units, unit price, discount, line revenue, cost of goods. |
-| 3 | `products.csv` | 23 | One row per SKU - product line, pack size, list price, unit cost. |
-| 4 |`customers.csv` | 1 400 | One row per customer - name, channel, segment, province, credit limit, assigned sales,representative. |
-| 5 |`ar_ledger.csv` | 48 144 |  One row per customer invoice - amount, due date, amount settled, settlement date. |
-| 6 |`gl_transactions.csv` | 102 003  | One row per journal line.   |
-| 7 |`listing_fess.csv` | 1 392 | One row per customer, SKU and month. |
-| 8 | `trade_promotions.csv` | 640 | Promotional support given to a customer on a SKU. |
+| File | Rows | Description |
+| ----------------------- | ------- | ---------------------------------------------------- |
+| `customers.csv` | 1,400 | One row per customer - name, channel, segment, province, credit limit, assigned sales,representative  |
+| `products.csv` | 23 | One row per SKU - product line, pack size, list price, unit cost  |
+| `sales_orders.csv` | 45,144 |  One row per order - customer, order date, delivery date, channel, sales representative |
+| `sales_lines.csv` | 168,172 | One row per order line - SKU, units, unit price, discount, line revenue, cost of goods  |
+| `ar_ledger` | 48,144 |  One row per customer invoice - amount, due date, amount settled, settlement date |
+| `reps.csv` | 18 | Sales representatives - territory, monthly target |
+| `rep_visits.csv` | 9,400 | Visits made by sales representatives to customers, with the outcome |
+| `trade_promotions` | 640 | Promotional support given to a customer on a SKU |
+| `vendors.csv` | 74 | Suppliers - type, payment terms |
+
+## 📦 How the tables connect
+
+• sales_orders.customer_id → customers.customer_id
+
+• sales_orders.order_id → sales_lines.order_id
+
+• sales_lines.sku → products.sku
+
+• sales_orders.rep_id and customers.rep_id → reps.rep_id
+
+• ar_ledger.customer_id → customers.customer_id
+
+• rep_visits.customer_id and trade_promotions.customer_id → customers.customer_id
 
 
 ## ⚠️ Data quality issues
